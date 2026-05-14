@@ -1,0 +1,40 @@
+
+SUCCESSFUL STEP:
+Set up Flask project and install necessary packages.
+
+
+SUCCESSFUL STEP:
+Configure SQLite database connection using Flask.
+
+
+SUCCESSFUL STEP:
+Define Note model with fields: id, title, content, created_at.
+
+
+SUCCESSFUL STEP:
+Initialize database and create notes table.
+
+
+SUCCESSFUL STEP:
+Implement endpoint to create a note with request data validation and error handling.
+
+
+SUCCESSFUL STEP:
+Implement endpoint to retrieve all notes, returning JSON list.
+
+
+SUCCESSFUL STEP:
+Implement endpoint to retrieve a single note by id with error handling for not found.
+
+
+SUCCESSFUL STEP:
+Implement endpoint to update a note by id with validation and error handling.
+
+
+SUCCESSFUL STEP:
+Implement endpoint to delete a note by id with error handling.
+
+
+SUCCESSFUL STEP:
+Test all endpoints for correct functionality and error responses.
+

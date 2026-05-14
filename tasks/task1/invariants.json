@@ -1,0 +1,13 @@
+{
+  "required_files": [
+    "app.py"
+  ],
+
+  "required_keywords": [
+    "Flask",
+    "sqlite3",
+    "notes"
+  ],
+
+  "forbidden_terms": []
+}

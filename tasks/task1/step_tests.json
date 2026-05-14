@@ -1,0 +1,43 @@
+{
+  "Set up a new Flask project and create the main application file.": [
+    "test_home"
+  ],
+
+  "Configure SQLite database connection using Flask's built-in support or sqlite3 module.": [
+    "test_home"
+  ],
+
+  "Define a database schema for notes.": [
+    "test_home"
+  ],
+
+  "Initialize the SQLite database and create the notes table.": [
+    "test_home"
+  ],
+
+  "Implement the create note endpoint (POST).": [
+    "test_create_note"
+  ],
+
+  "Implement the get all notes endpoint (GET).": [
+    "test_get_notes"
+  ],
+
+  "Implement the get single note endpoint (GET by id).": [
+    "test_get_single_note"
+  ],
+
+  "Implement the update note endpoint (PUT).": [
+    "test_update_note"
+  ],
+
+  "Implement the delete note endpoint (DELETE).": [
+    "test_delete_note"
+  ],
+
+  "Add validation and error handling.": [
+    "test_create_note",
+    "test_get_notes",
+    "test_update_note"
+  ]
+}
